@@ -4,7 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Index from './pages/Index';
 import Perfil from './pages/Perfil';
 import Login from './pages/Login';
-import Registro from './src/Registro';
+import Registro from './pages/Registro';
 import Modulo1 from './pages/Modulo1';
 
 
