@@ -1,11 +1,13 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+
 import Index from './pages/Index';
 import Perfil from './pages/Perfil';
 import Login from './pages/Login';
 import Registro from './pages/Registro';
 import Modulo1 from './pages/Modulo1';
+import './index.css';
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
