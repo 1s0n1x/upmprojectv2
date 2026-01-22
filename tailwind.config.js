@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
-    // IMPORTANTE: Agrega esta lï¿½nea para que detecte tus archivos JSX
+export default {
+    // IMPORTANTE: Agrega esta línea para que detecte tus archivos JSX
     content: [
         "./index.html",
         "./src/**/*.{js,ts,jsx,tsx}",

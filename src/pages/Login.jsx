@@ -12,7 +12,7 @@ const Login = () => {
     e.preventDefault();
     setError('');
     
-    // Leer usuarios almacenados (Lï¿½gica existente)
+    // Leer usuarios almacenados (Lógica existente)
     const users = JSON.parse(localStorage.getItem('users') || '[]');
     const user = users.find(u => u.email === email && u.password === password);
     
@@ -20,7 +20,7 @@ const Login = () => {
       localStorage.setItem('currentUser', JSON.stringify(user));
       navigate('/perfil');
     } else {
-      setError('Credenciales invï¿½lidas');
+      setError('Credenciales inválidas');
     }
   };
 
@@ -79,7 +79,7 @@ const Login = () => {
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <label className="block text-xs font-bold text-slate-400 uppercase tracking-[0.15em]" htmlFor="password">
-                    Contraseï¿½a
+                    Contraseña
                   </label>
                 </div>
                 <div className="relative">
@@ -87,7 +87,7 @@ const Login = () => {
                   <input 
                     className="w-full bg-slate-900/50 border border-transparent focus:border-primary focus:ring-1 focus:ring-primary/20 rounded-xl pl-14 pr-14 py-4 text-base transition-all text-white placeholder-slate-600 outline-none" 
                     id="password" 
-                    placeholder="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" 
+                    placeholder="••••••••"
                     type="password" 
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
@@ -105,27 +105,27 @@ const Login = () => {
                 <input className="rounded border-slate-700 bg-slate-900 text-primary focus:ring-primary focus:ring-offset-slate-900 size-5" type="checkbox" />
                 <span className="text-sm text-slate-400 group-hover:text-slate-300 transition-colors">Recordarme</span>
               </label>
-              <a className="text-sm text-primary font-semibold hover:text-primary/80 transition-colors" href="#">ï¿½Olvidaste tu contraseï¿½a?</a>
+              <a className="text-sm text-primary font-semibold hover:text-primary/80 transition-colors" href="#">¿Olvidaste tu contraseña?</a>
             </div>
 
-            {/* Botï¿½n Submit */}
+            {/* Botón Submit */}
             <button type="submit" className="w-full py-5 bg-primary hover:bg-[#00d8eb] text-slate-900 text-lg font-black rounded-xl transition-all shadow-xl shadow-primary/20 active:scale-[0.99] uppercase tracking-wider">
               Acceder al Panel
             </button>
           </form>
 
           <div className="mt-10 pt-8 border-t border-slate-700/50 text-center">
-            <p className="text-sm text-slate-500">ï¿½No tienes una cuenta? <a className="text-white font-bold hover:text-primary transition-colors hover:underline underline-offset-4" href="#">Contacta con tu facultad</a></p>
+            <p className="text-sm text-slate-500">¿No tienes una cuenta? <a className="text-white font-bold hover:text-primary transition-colors hover:underline underline-offset-4" href="#">Contacta con tu facultad</a></p>
           </div>
         </div>
 
         <footer className="mt-12 text-center text-xs text-slate-500 space-y-4 pb-8">
           <div className="flex justify-center gap-8">
             <a className="hover:text-primary transition-colors py-2" href="#">Privacidad</a>
-            <a className="hover:text-primary transition-colors py-2" href="#">Tï¿½rminos</a>
-            <a className="hover:text-primary transition-colors py-2" href="#">Soporte Tï¿½cnico</a>
+            <a className="hover:text-primary transition-colors py-2" href="#">Términos</a>
+            <a className="hover:text-primary transition-colors py-2" href="#">Soporte Técnico</a>
           </div>
-          <p>ï¿½ 2024 Lumina IA Platforms Inc. Todos los derechos reservados.</p>
+          <p>© 2024 Lumina IA Platforms Inc. Todos los derechos reservados.</p>
         </footer>
       </main>
     </div>
